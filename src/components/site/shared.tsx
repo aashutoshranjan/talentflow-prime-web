@@ -203,7 +203,7 @@ export function PageHero({
   title,
   sub,
 }: {
-  eyebrow: string;
+  eyebrow: React.ReactNode;
   title: React.ReactNode;
   sub?: React.ReactNode;
 }) {
