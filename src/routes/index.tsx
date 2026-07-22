@@ -19,10 +19,10 @@ export const Route = createFileRoute("/")({
         content:
           "Premier recruitment firm in Ranchi, Jharkhand. Zero upfront risk, 60-day replacement guarantee, and pan-India talent sourcing.",
       },
-      { property: "og:title", content: "Talentflow Hiring Solutions" },
+      { property: "og:title", content: "Talentflow Hiring Solutions — Hire Top Talent 2x Faster" },
       {
         property: "og:description",
-        content: "Hire top-performing professionals 2x faster with zero upfront risk.",
+        content: "Premier recruitment firm in Ranchi, Jharkhand. Zero upfront risk, 60-day replacement guarantee, and pan-India talent sourcing.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
