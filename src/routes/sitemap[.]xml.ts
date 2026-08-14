@@ -3,7 +3,7 @@ import type {} from "@tanstack/react-start";
 
 const BASE_URL = "";
 
-const paths = ["/", "/about", "/services", "/why-us", "/domains", "/careers", "/contact"];
+const paths = ["/", "/about", "/services", "/why-us", "/domains", "/careers", "/internship", "/payment", "/contact"];
 
 export const Route = createFileRoute("/sitemap.xml")({
   server: {

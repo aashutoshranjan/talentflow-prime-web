@@ -14,17 +14,17 @@ import { SiteShell, PageHero, SectionHeading } from "@/components/site/shared";
 export const Route = createFileRoute("/services")({
   head: () => ({
     meta: [
-      { title: "Services — Talentflow Hiring Solutions" },
+      { title: "IT Services — Software, Cloud & AI | Talentflow Hyderabad" },
       {
         name: "description",
         content:
-          "Permanent hiring, executive search and volume recruitment — with pre-vetted candidates delivered in days and a 60-day replacement guarantee.",
+          "Custom software development, cloud & DevOps, data and AI engineering from our Hyderabad team — delivered with a 60-day post-launch warranty.",
       },
-      { property: "og:title", content: "Services — Talentflow Hiring Solutions" },
+      { property: "og:title", content: "IT Services — Software, Cloud & AI | Talentflow Hyderabad" },
       {
         property: "og:description",
         content:
-          "Permanent hiring, executive search and volume recruitment backed by a 60-day guarantee.",
+          "Custom software, cloud, data and AI engineering backed by a 60-day post-launch warranty.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -36,29 +36,29 @@ export const Route = createFileRoute("/services")({
 const services = [
   {
     icon: Search,
-    title: "Permanent Recruitment",
-    desc: "End-to-end sourcing, screening, and closing for mid to senior roles across every function.",
-    points: ["Role calibration", "Pre-vetted shortlists", "Offer & onboarding support"],
+    title: "Custom Software Development",
+    desc: "Web and mobile products built end-to-end — discovery, architecture, delivery and support.",
+    points: ["React & Next.js frontends", "Node / Java / Python APIs", "Mobile apps & integrations"],
   },
   {
     icon: Briefcase,
-    title: "Executive Search",
-    desc: "Confidential, mandate-based search for CXO, VP and Director-level leadership hires.",
-    points: ["Discreet outreach", "Market mapping", "Reference-verified finalists"],
+    title: "Cloud & DevOps Engineering",
+    desc: "Cloud migration, infrastructure-as-code and CI/CD pipelines that make releases boring.",
+    points: ["AWS / Azure / GCP", "Kubernetes & Docker", "Monitoring & cost control"],
   },
   {
     icon: Target,
-    title: "Volume & Niche Hiring",
-    desc: "Scale hiring for GTM teams, healthcare units, hospitality floors and specialised IT stacks.",
-    points: ["Bulk sourcing pipelines", "Domain-expert recruiters", "Weekly delivery cadence"],
+    title: "Data, AI & Automation",
+    desc: "Data platforms, analytics dashboards and applied AI that turn operations into advantage.",
+    points: ["Data pipelines & warehouses", "LLM & ML integrations", "Workflow automation"],
   },
 ];
 
 const steps = [
-  { icon: FileText, title: "Submit Requirement", desc: "Share the role, must-haves and timeline." },
-  { icon: Users, title: "Get Top Candidates", desc: "Pre-screened shortlist within days." },
-  { icon: Handshake, title: "Interview & Select", desc: "Meet finalists — we coordinate everything." },
-  { icon: Rocket, title: "Onboard Risk-Free", desc: "60-day replacement coverage built in." },
+  { icon: FileText, title: "Discovery", desc: "Share your goals, scope and timeline." },
+  { icon: Users, title: "Blueprint & Squad", desc: "Architecture, estimate and a dedicated team." },
+  { icon: Handshake, title: "Build in Sprints", desc: "Weekly demos, transparent progress." },
+  { icon: Rocket, title: "Launch & Support", desc: "60-day post-launch warranty built in." },
 ];
 
 function Services() {
@@ -68,18 +68,18 @@ function Services() {
         eyebrow="Our Services"
         title={
           <>
-            Recruitment services, <span className="text-gradient">tuned to your team.</span>
+            IT services, <span className="text-gradient">engineered for your roadmap.</span>
           </>
         }
-        sub="From a single critical hire to scaling an entire function — Talentflow delivers pre-vetted talent with speed, precision and a guarantee."
+        sub="From a single product build to scaling an entire platform — Talentflow delivers software with speed, precision and a warranty."
       />
 
       <section className="py-20 sm:py-28">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHeading
             eyebrow="What We Do"
-            title="Three ways we help you hire."
-            sub="Every engagement is led by a senior recruiter who owns your search end-to-end."
+            title="Three ways we build with you."
+            sub="Every engagement is led by a senior engineer who owns delivery end-to-end."
           />
           <div className="mt-14 grid md:grid-cols-3 gap-5">
             {services.map((s) => (
@@ -122,7 +122,7 @@ function Services() {
             light
             title={
               <>
-                From brief to onboard in <span className="text-gradient">four crisp steps.</span>
+                From brief to launch in <span className="text-gradient">four crisp steps.</span>
               </>
             }
           />
@@ -145,7 +145,7 @@ function Services() {
               to="/contact"
               className="inline-flex items-center gap-2 rounded-xl bg-cta px-6 py-3.5 text-base font-semibold text-navy-deep shadow-glow"
             >
-              Start your free trial search <ArrowRight className="h-4 w-4" />
+              Book a free consultation <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
         </div>
