@@ -107,9 +107,13 @@ export function Footer() {
           <div className="md:col-span-2">
             <Logo dark />
             <p className="mt-4 text-sm max-w-sm leading-relaxed">
-              Talentflow Hiring Solutions is a premier recruitment partner based in Hyderabad, Telangana,
-              serving businesses across India with speed, precision, and a 60-day guarantee.
+              Talentflow is an IT services and technology company headquartered in Hyderabad —
+              building software, cloud and data platforms, and training the next generation of
+              engineers through our structured internship programs.
             </p>
+            <address className="mt-5 not-italic text-sm leading-relaxed text-white/60">
+              {COMPANY_ADDRESS}
+            </address>
           </div>
           <div>
             <div className="text-white font-semibold text-sm">Quick Links</div>
