@@ -81,19 +81,19 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "description",
         content:
-          "Premier recruitment firm in Ranchi, Jharkhand. Zero upfront risk, 60-day replacement guarantee, and pan-India talent sourcing.",
+          "Premier recruitment firm in Hyderabad, Telangana. Zero upfront risk, 60-day replacement guarantee, and pan-India talent sourcing.",
       },
       { name: "author", content: "Talentflow Hiring Solutions" },
       { property: "og:title", content: "Talentflow Hiring Solutions — Hire Top Talent 2x Faster" },
       {
         property: "og:description",
         content:
-          "Premier recruitment firm in Ranchi, Jharkhand. Zero upfront risk, 60-day replacement guarantee, and pan-India talent sourcing.",
+          "Premier recruitment firm in Hyderabad, Telangana. Zero upfront risk, 60-day replacement guarantee, and pan-India talent sourcing.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Talentflow Hiring Solutions — Hire Top Talent 2x Faster" },
-      { name: "twitter:description", content: "Premier recruitment firm in Ranchi, Jharkhand. Zero upfront risk, 60-day replacement guarantee, and pan-India talent sourcing." },
+      { name: "twitter:description", content: "Premier recruitment firm in Hyderabad, Telangana. Zero upfront risk, 60-day replacement guarantee, and pan-India talent sourcing." },
       { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/93bba9bc-bfd6-4cc7-91fe-f2ba1aba29f3/id-preview-fe401a23--9960ee95-26e8-459f-bf02-305dfb038323.lovable.app-1784680778189.png" },
       { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/93bba9bc-bfd6-4cc7-91fe-f2ba1aba29f3/id-preview-fe401a23--9960ee95-26e8-459f-bf02-305dfb038323.lovable.app-1784680778189.png" },
     ],

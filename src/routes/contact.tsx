@@ -10,7 +10,7 @@ export const Route = createFileRoute("/contact")({
       {
         name: "description",
         content:
-          "Ready to scale your team? Reach Talentflow Hiring Solutions in Ranchi, Jharkhand. First hire on us — schedule your free trial search today.",
+          "Ready to scale your team? Reach Talentflow Hiring Solutions in Hyderabad, Telangana. First hire on us — schedule your free trial search today.",
       },
       { property: "og:title", content: "Contact Talentflow Hiring Solutions" },
       {
@@ -58,9 +58,9 @@ function Contact() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-12 gap-10">
             <div className="lg:col-span-5">
-              <SectionHeading eyebrow="Talentflow HQ" title="Ranchi, Jharkhand — Serving Pan-India." />
+              <SectionHeading eyebrow="Talentflow HQ" title="Gachibowli, Hyderabad — Serving Clients Globally." />
               <div className="mt-8 space-y-4">
-                <InfoRow icon={MapPin} label="Ranchi, Jharkhand · India" />
+                <InfoRow icon={MapPin} label="Gachibowli, Hyderabad, Telangana · India" />
                 <InfoRow icon={Mail} label="hello@talentflow.in" />
                 <InfoRow icon={Phone} label="+91 · Contact via form for direct line" />
               </div>

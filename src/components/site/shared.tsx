@@ -107,7 +107,7 @@ export function Footer() {
           <div className="md:col-span-2">
             <Logo dark />
             <p className="mt-4 text-sm max-w-sm leading-relaxed">
-              Talentflow Hiring Solutions is a premier recruitment partner based in Ranchi, Jharkhand,
+              Talentflow Hiring Solutions is a premier recruitment partner based in Hyderabad, Telangana,
               serving businesses across India with speed, precision, and a 60-day guarantee.
             </p>
           </div>
@@ -130,7 +130,7 @@ export function Footer() {
               <SocialLink icon={Twitter} />
               <SocialLink icon={Instagram} />
             </div>
-            <div className="mt-6 text-sm">Ranchi, Jharkhand — India</div>
+            <div className="mt-6 text-sm">Hyderabad, Telangana — India</div>
           </div>
         </div>
         <div className="mt-12 border-t border-white/10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-white/50">

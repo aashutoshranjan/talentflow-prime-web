@@ -17,12 +17,12 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Premier recruitment firm in Ranchi, Jharkhand. Zero upfront risk, 60-day replacement guarantee, and pan-India talent sourcing.",
+          "Premier recruitment firm in Hyderabad, Telangana. Zero upfront risk, 60-day replacement guarantee, and pan-India talent sourcing.",
       },
       { property: "og:title", content: "Talentflow Hiring Solutions — Hire Top Talent 2x Faster" },
       {
         property: "og:description",
-        content: "Premier recruitment firm in Ranchi, Jharkhand. Zero upfront risk, 60-day replacement guarantee, and pan-India talent sourcing.",
+        content: "Premier recruitment firm in Hyderabad, Telangana. Zero upfront risk, 60-day replacement guarantee, and pan-India talent sourcing.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -42,7 +42,7 @@ const highlights = [
   "Pre-vetted candidates delivered in days",
   "60-day free replacement on every hire",
   "Startup-friendly, enterprise-grade quality",
-  "Pan-India sourcing from a Ranchi HQ",
+  "Pan-India sourcing from our Hyderabad HQ",
 ];
 
 function Home() {
@@ -67,7 +67,7 @@ function Home() {
           <div className="mx-auto max-w-4xl text-center animate-fade-in">
             <span className="inline-flex items-center gap-2 rounded-full glass px-4 py-1.5 text-xs font-medium text-white/90">
               <MapPin className="h-3.5 w-3.5 text-emerald" />
-              Based in Ranchi, Jharkhand · Serving Pan-India
+              Based in Gachibowli, Hyderabad · Serving Clients Globally
             </span>
             <h1 className="mt-6 text-4xl sm:text-6xl lg:text-7xl font-extrabold text-white leading-[1.05]">
               Hire Top Talent <span className="text-gradient">2x Faster</span> —
