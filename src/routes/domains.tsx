@@ -13,16 +13,16 @@ import { SiteShell, PageHero, SectionHeading } from "@/components/site/shared";
 export const Route = createFileRoute("/domains")({
   head: () => ({
     meta: [
-      { title: "Domain Expertise — Talentflow Hiring Solutions" },
+      { title: "Technology Capabilities — Talentflow IT Services Hyderabad" },
       {
         name: "description",
         content:
-          "Deep recruiter specialisation across IT, Non-IT, Executive Leadership, Healthcare, Hospitality and Sales, Marketing & Finance.",
+          "Engineering depth across software development, cloud, data & AI, and the industries we build for — healthcare, hospitality, manufacturing and finance.",
       },
-      { property: "og:title", content: "Domain Expertise — Talentflow" },
+      { property: "og:title", content: "Technology Capabilities — Talentflow" },
       {
         property: "og:description",
-        content: "Specialist recruiters across six core industry verticals.",
+        content: "Specialist engineering teams across six core capability areas.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -35,38 +35,38 @@ const domains = [
   {
     icon: Code2,
     title: "IT & Software Development",
-    desc: "Full-stack, cloud, DevOps, data & AI specialists.",
-    roles: ["Software Engineers", "DevOps / SRE", "Data & AI Engineers", "Product & Design"],
+    desc: "Web, mobile and platform engineering across modern stacks.",
+    roles: ["React & Next.js", "Node / Java / Python", "Mobile (iOS & Android)", "API & Integrations"],
   },
   {
     icon: Factory,
-    title: "Non-IT & Core Operations",
-    desc: "Manufacturing, logistics, engineering & plant leadership.",
-    roles: ["Plant Managers", "Supply Chain", "Quality & Safety", "Engineering Leads"],
+    title: "Cloud & Infrastructure",
+    desc: "Cloud migration, DevOps automation and reliability engineering.",
+    roles: ["AWS / Azure / GCP", "Kubernetes", "CI/CD Pipelines", "SRE & Monitoring"],
   },
   {
     icon: Briefcase,
-    title: "Executive & Management",
-    desc: "CXO, VP and Director-level leadership search.",
-    roles: ["CEO / COO", "VP / Director", "Business Heads", "Functional Leaders"],
+    title: "Data, AI & Analytics",
+    desc: "Data platforms, dashboards and applied AI for real decisions.",
+    roles: ["Data Engineering", "BI & Dashboards", "ML & LLM Apps", "Automation"],
   },
   {
     icon: HeartPulse,
-    title: "Healthcare & Medical",
-    desc: "Clinicians, allied health & hospital administration.",
-    roles: ["Doctors & Consultants", "Nursing Leads", "Allied Health", "Hospital Ops"],
+    title: "Healthcare Technology",
+    desc: "HIS, patient portals and compliant health data systems.",
+    roles: ["Patient Portals", "HIS Integrations", "Telehealth Apps", "Health Analytics"],
   },
   {
     icon: UtensilsCrossed,
-    title: "Hospitality & Service",
-    desc: "Hotels, restaurants, luxury & guest experience.",
-    roles: ["General Managers", "F&B Leaders", "Front Office", "Chefs & Culinary"],
+    title: "Hospitality & Commerce",
+    desc: "Booking engines, POS and digital guest experiences.",
+    roles: ["Booking Platforms", "E-commerce", "POS Integrations", "Loyalty Apps"],
   },
   {
     icon: LineChart,
-    title: "Sales, Marketing & Finance",
-    desc: "Revenue, growth, brand & finance leaders.",
-    roles: ["Sales & BD", "Growth & Marketing", "Finance & FP&A", "Accounts & Audit"],
+    title: "Enterprise & Fintech",
+    desc: "CRM, ERP and secure financial applications.",
+    roles: ["CRM & ERP", "Payments", "Compliance & Security", "Reporting"],
   },
 ];
 
@@ -74,19 +74,19 @@ function Domains() {
   return (
     <SiteShell>
       <PageHero
-        eyebrow="Domain Expertise"
+        eyebrow="Technology Capabilities"
         title={
           <>
-            Deep specialists across every <span className="text-gradient">industry that matters.</span>
+            Deep engineering across every <span className="text-gradient">stack that matters.</span>
           </>
         }
-        sub="From boardrooms to hospital floors, our recruiters live and breathe the domains they hire for."
+        sub="From cloud infrastructure to AI products, our engineers live and breathe the technologies they build with."
       />
 
       <section className="py-20 sm:py-28">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHeading
-            eyebrow="Six Core Verticals"
+            eyebrow="Six Core Capabilities"
             title="Where Talentflow delivers, consistently."
           />
           <div className="mt-14 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">

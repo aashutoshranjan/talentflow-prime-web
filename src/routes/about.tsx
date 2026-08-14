@@ -9,7 +9,7 @@ export const Route = createFileRoute("/about")({
       {
         name: "description",
         content:
-          "Talentflow is a Ranchi-based recruitment firm built on speed, precision, and a genuine partnership with the businesses we hire for.",
+          "Talentflow is a Hyderabad-based recruitment firm built on speed, precision, and a genuine partnership with the businesses we hire for.",
       },
       { property: "og:title", content: "About Talentflow Hiring Solutions" },
       {
@@ -52,7 +52,7 @@ function About() {
         }
         title={
           <>
-            Recruitment, <span className="text-gradient">reimagined from Ranchi.</span>
+            Recruitment, <span className="text-gradient">engineered from Hyderabad.</span>
           </>
         }
         sub="We're a boutique recruitment firm helping ambitious teams across India hire high-performing professionals — faster, cheaper, and with zero upfront risk."
@@ -67,7 +67,7 @@ function About() {
               sub="Talentflow Hiring Solutions was founded to solve a simple problem: quality recruitment shouldn't be slow, expensive, or a leap of faith."
             />
             <p className="mt-6 text-muted-foreground leading-relaxed">
-              From our headquarters in Ranchi, Jharkhand, we support startups, SMEs and enterprises
+              From our headquarters in Hyderabad, Telangana, we support startups, SMEs and enterprises
               across India. Our recruiters combine deep local networks with pan-India sourcing to
               deliver pre-vetted candidates — usually within days, not weeks.
             </p>

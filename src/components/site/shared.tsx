@@ -11,6 +11,13 @@ import {
   type LucideIcon,
 } from "lucide-react";
 
+export const COMPANY_ADDRESS =
+  "45E/3, Behind Vyshnavi Cynosure, Telecom Nagar, Gachibowli, Hyderabad, Telangana 500032";
+
+export const SUPPORT_EMAIL = "support@enerzcloud.com";
+export const SUPPORT_WHATSAPP = "+91-9288236779";
+export const SUPPORT_WHATSAPP_URL = "https://wa.me/919288236779";
+
 export const navLinks = [
   { label: "Home", to: "/" },
   { label: "About", to: "/about" },
@@ -18,6 +25,7 @@ export const navLinks = [
   { label: "Why Us", to: "/why-us" },
   { label: "Domains", to: "/domains" },
   { label: "Careers", to: "/careers" },
+  { label: "Internship", to: "/internship" },
   { label: "Contact", to: "/contact" },
 ] as const;
 
@@ -60,7 +68,7 @@ export function Header() {
               to="/contact"
               className="hidden sm:inline-flex items-center gap-1.5 rounded-xl bg-cta px-4 py-2.5 text-sm font-semibold text-navy-deep shadow-glow hover:opacity-90 transition"
             >
-              Claim Free First Hire <ArrowRight className="h-4 w-4" />
+              Start Your Project <ArrowRight className="h-4 w-4" />
             </Link>
             <button
               className="lg:hidden p-2 rounded-lg text-navy-deep"
@@ -89,7 +97,7 @@ export function Header() {
                 onClick={() => setOpen(false)}
                 className="mt-2 inline-flex items-center justify-center gap-1.5 rounded-xl bg-cta px-4 py-2.5 text-sm font-semibold text-navy-deep"
               >
-                Claim Free First Hire
+                Start Your Project
               </Link>
             </nav>
           </div>
@@ -107,9 +115,13 @@ export function Footer() {
           <div className="md:col-span-2">
             <Logo dark />
             <p className="mt-4 text-sm max-w-sm leading-relaxed">
-              Talentflow Hiring Solutions is a premier recruitment partner based in Ranchi, Jharkhand,
-              serving businesses across India with speed, precision, and a 60-day guarantee.
+              Talentflow is an IT services and technology company headquartered in Hyderabad —
+              building software, cloud and data platforms, and training the next generation of
+              engineers through our structured internship programs.
             </p>
+            <address className="mt-5 not-italic text-sm leading-relaxed text-white/60">
+              {COMPANY_ADDRESS}
+            </address>
           </div>
           <div>
             <div className="text-white font-semibold text-sm">Quick Links</div>
@@ -130,7 +142,13 @@ export function Footer() {
               <SocialLink icon={Twitter} />
               <SocialLink icon={Instagram} />
             </div>
-            <div className="mt-6 text-sm">Ranchi, Jharkhand — India</div>
+            <div className="mt-6 text-sm">Gachibowli, Hyderabad — India</div>
+            <a href={`mailto:${SUPPORT_EMAIL}`} className="mt-2 block text-sm hover:text-emerald">
+              {SUPPORT_EMAIL}
+            </a>
+            <a href={SUPPORT_WHATSAPP_URL} className="mt-1 block text-sm hover:text-emerald">
+              {SUPPORT_WHATSAPP}
+            </a>
           </div>
         </div>
         <div className="mt-12 border-t border-white/10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-white/50">

@@ -9,12 +9,12 @@ export const Route = createFileRoute("/careers")({
       {
         name: "description",
         content:
-          "Explore open roles at Talentflow Hiring Solutions and apply through our official application form. Based in Ranchi, Jharkhand — hiring pan-India.",
+          "Explore open roles at Talentflow Hiring Solutions and apply through our official application form. Based in Hyderabad, Telangana — hiring pan-India.",
       },
       { property: "og:title", content: "Careers at Talentflow Hiring Solutions" },
       {
         property: "og:description",
-        content: "Open roles at a fast-growing recruitment firm based in Ranchi.",
+        content: "Open roles at a fast-growing recruitment firm based in Hyderabad.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -26,19 +26,19 @@ export const Route = createFileRoute("/careers")({
 const openings = [
   {
     title: "Senior Recruitment Consultant",
-    location: "Ranchi, Jharkhand",
+    location: "Hyderabad, Telangana",
     type: "Full-time",
     desc: "Own end-to-end searches for IT and non-IT mandates across pan-India clients.",
   },
   {
     title: "Talent Sourcing Specialist",
-    location: "Ranchi / Remote",
+    location: "Hyderabad / Remote",
     type: "Full-time",
     desc: "Build sourcing pipelines across LinkedIn, portals and networks for niche roles.",
   },
   {
     title: "Client Partnerships Manager",
-    location: "Ranchi, Jharkhand",
+    location: "Hyderabad, Telangana",
     type: "Full-time",
     desc: "Grow key accounts, own delivery quality, and expand Talentflow's client footprint.",
   },

@@ -13,16 +13,16 @@ import { SiteShell, SectionHeading } from "@/components/site/shared";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Talentflow Hiring Solutions — Hire Top Talent 2x Faster" },
+      { title: "Talentflow — IT Services, Software & Cloud Company in Hyderabad" },
       {
         name: "description",
         content:
-          "Premier recruitment firm in Ranchi, Jharkhand. Zero upfront risk, 60-day replacement guarantee, and pan-India talent sourcing.",
+          "Talentflow is an IT services company in Gachibowli, Hyderabad building software, cloud, data and AI solutions — plus mentor-led internship programs.",
       },
-      { property: "og:title", content: "Talentflow Hiring Solutions — Hire Top Talent 2x Faster" },
+      { property: "og:title", content: "Talentflow — IT Services, Software & Cloud Company in Hyderabad" },
       {
         property: "og:description",
-        content: "Premier recruitment firm in Ranchi, Jharkhand. Zero upfront risk, 60-day replacement guarantee, and pan-India talent sourcing.",
+        content: "Talentflow is an IT services company in Gachibowli, Hyderabad building software, cloud, data and AI solutions — plus mentor-led internship programs.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -32,17 +32,17 @@ export const Route = createFileRoute("/")({
 });
 
 const heroFeatures = [
-  { icon: Gift, title: "1st Hire Free", desc: "Test our service, risk-free" },
-  { icon: Clock, title: "Fast Turnaround", desc: "Candidates within days" },
-  { icon: ShieldCheck, title: "60-Day Guarantee", desc: "Replacement assured" },
-  { icon: Wallet, title: "Affordable Rates", desc: "Premium at market pricing" },
+  { icon: Gift, title: "Free Discovery Call", desc: "Scope your build, risk-free" },
+  { icon: Clock, title: "Rapid Delivery", desc: "Working software in weeks" },
+  { icon: ShieldCheck, title: "60-Day Warranty", desc: "Post-launch support included" },
+  { icon: Wallet, title: "Transparent Pricing", desc: "Enterprise quality, fair rates" },
 ];
 
 const highlights = [
-  "Pre-vetted candidates delivered in days",
-  "60-day free replacement on every hire",
-  "Startup-friendly, enterprise-grade quality",
-  "Pan-India sourcing from a Ranchi HQ",
+  "Product-grade engineering squads on demand",
+  "60-day post-launch warranty on every release",
+  "Startup-friendly, enterprise-grade architecture",
+  "Engineered from our Gachibowli, Hyderabad HQ",
 ];
 
 function Home() {
@@ -67,22 +67,22 @@ function Home() {
           <div className="mx-auto max-w-4xl text-center animate-fade-in">
             <span className="inline-flex items-center gap-2 rounded-full glass px-4 py-1.5 text-xs font-medium text-white/90">
               <MapPin className="h-3.5 w-3.5 text-emerald" />
-              Based in Ranchi, Jharkhand · Serving Pan-India
+              Based in Gachibowli, Hyderabad · Serving Clients Globally
             </span>
             <h1 className="mt-6 text-4xl sm:text-6xl lg:text-7xl font-extrabold text-white leading-[1.05]">
-              Hire Top Talent <span className="text-gradient">2x Faster</span> —
-              <br className="hidden sm:block" /> Zero Upfront Risk.
+              Ship Software <span className="text-gradient">2x Faster</span> —
+              <br className="hidden sm:block" /> Engineered to Last.
             </h1>
             <p className="mt-6 text-lg sm:text-xl text-white/70 max-w-2xl mx-auto leading-relaxed">
-              Talentflow Hiring Solutions connects companies with high-performing professionals across
-              IT, Non-IT, Management, Healthcare, and Hospitality.
+              Talentflow is a full-stack IT services company building web and mobile products, cloud
+              platforms, data pipelines and AI solutions for teams across the globe.
             </p>
             <div className="mt-9 flex flex-col sm:flex-row items-center justify-center gap-3">
               <Link
                 to="/contact"
                 className="group inline-flex items-center gap-2 rounded-xl bg-cta px-6 py-3.5 text-base font-semibold text-navy-deep shadow-glow hover:scale-[1.02] transition-transform"
               >
-                Get Your First Hire Free
+                Book a Free Consultation
                 <ArrowRight className="h-4 w-4 group-hover:translate-x-0.5 transition-transform" />
               </Link>
               <Link
@@ -119,24 +119,24 @@ function Home() {
             <div className="relative grid lg:grid-cols-5 gap-8 items-center">
               <div className="lg:col-span-3">
                 <span className="inline-flex items-center gap-2 rounded-full glass px-3 py-1 text-xs font-medium text-emerald">
-                  <Gift className="h-3.5 w-3.5" /> Zero-Risk Trial
+                  <Gift className="h-3.5 w-3.5" /> Internship Program
                 </span>
                 <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-white">
-                  Experience Talentflow Quality with{" "}
-                  <span className="text-gradient">Zero Risk.</span>
+                  Launch Your Tech Career with{" "}
+                  <span className="text-gradient">Talentflow.</span>
                 </h2>
                 <p className="mt-5 text-white/70 text-lg leading-relaxed max-w-xl">
-                  We're so confident in our hiring precision that we offer your first candidate
-                  recruitment completely complementary. See the quality of our candidates before
-                  making any long-term commitment.
+                  Join our mentor-led internship program in full stack development, cloud, data
+                  and AI. Work on live client projects, get reviewed by senior engineers, and earn
+                  a verifiable completion certificate.
                 </p>
               </div>
               <div className="lg:col-span-2 flex lg:justify-end">
                 <Link
-                  to="/contact"
+                  to="/internship"
                   className="inline-flex items-center gap-2 rounded-xl bg-cta px-6 py-4 text-base font-semibold text-navy-deep shadow-glow hover:scale-[1.02] transition-transform"
                 >
-                  Schedule Your Free Trial Search
+                  Apply for an Internship
                   <ArrowRight className="h-4 w-4" />
                 </Link>
               </div>
@@ -150,8 +150,8 @@ function Home() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
           <SectionHeading
             eyebrow="Why teams choose us"
-            title="Recruitment engineered for outcomes, not resumes."
-            sub="A boutique search partner delivering enterprise-grade quality — with a guarantee that puts your risk to zero."
+            title="Technology engineered for outcomes, not slide decks."
+            sub="A boutique engineering partner delivering enterprise-grade software — with a warranty that puts your risk to zero."
           />
           <ul className="grid sm:grid-cols-2 gap-4">
             {highlights.map((h) => (
@@ -169,7 +169,7 @@ function Home() {
               to="/domains"
               className="inline-flex items-center gap-2 rounded-xl bg-navy-deep px-5 py-3 text-sm font-semibold text-white hover:bg-navy transition"
             >
-              See our domain expertise <ArrowRight className="h-4 w-4" />
+              See our tech capabilities <ArrowRight className="h-4 w-4" />
             </Link>
             <Link
               to="/why-us"

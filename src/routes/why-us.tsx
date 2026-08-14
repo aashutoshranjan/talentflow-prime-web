@@ -42,7 +42,7 @@ const values = [
   {
     icon: MapPin,
     title: "Local Roots, Pan-India Reach",
-    desc: "Deep networks in Jharkhand paired with nationwide sourcing capability.",
+    desc: "Deep engineering networks in Hyderabad paired with nationwide sourcing capability.",
   },
 ];
 
