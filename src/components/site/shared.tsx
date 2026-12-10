@@ -1,20 +1,11 @@
 import { useState } from "react";
 import { Link } from "@tanstack/react-router";
-import {
-  ArrowRight,
-  Sparkles,
-  Linkedin,
-  Twitter,
-  Instagram,
-  Menu,
-  X,
-  type LucideIcon,
-} from "lucide-react";
+import { ArrowRight, Sparkles, Menu, X } from "lucide-react";
 
 export const COMPANY_ADDRESS =
-  "45E/3, Behind Vyshnavi Cynosure, Telecom Nagar, Gachibowli, Hyderabad, Telangana 500032";
+  "E95, Nagina Colony Rd, Ware House Colony, Nagina Singh Colony, Chapra, Bihar - 841301, India.";
 
-export const SUPPORT_EMAIL = "support@enerzcloud.com";
+export const SUPPORT_EMAIL = "contact@skillzenloop.com";
 export const SUPPORT_WHATSAPP = "+91-9288236779";
 export const SUPPORT_WHATSAPP_URL = "https://wa.me/919288236779";
 
@@ -22,10 +13,7 @@ export const navLinks = [
   { label: "Home", to: "/" },
   { label: "About", to: "/about" },
   { label: "Services", to: "/services" },
-  { label: "Why Us", to: "/why-us" },
-  { label: "Domains", to: "/domains" },
-  { label: "Careers", to: "/careers" },
-  { label: "Internship", to: "/internship" },
+  { label: "Jobs", to: "/careers" },
   { label: "Contact", to: "/contact" },
 ] as const;
 
@@ -36,7 +24,7 @@ export function Logo({ dark = false }: { dark?: boolean }) {
         <Sparkles className="h-5 w-5 text-navy-deep" strokeWidth={2.5} />
       </span>
       <span className={dark ? "text-white" : "text-navy-deep"}>
-        Talent<span className="text-gradient">flow</span>
+        Skillzen<span className="text-gradient">loop</span>
       </span>
     </Link>
   );
@@ -68,7 +56,7 @@ export function Header() {
               to="/contact"
               className="hidden sm:inline-flex items-center gap-1.5 rounded-xl bg-cta px-4 py-2.5 text-sm font-semibold text-navy-deep shadow-glow hover:opacity-90 transition"
             >
-              Start Your Project <ArrowRight className="h-4 w-4" />
+              Contact <ArrowRight className="h-4 w-4" />
             </Link>
             <button
               className="lg:hidden p-2 rounded-lg text-navy-deep"
@@ -97,7 +85,7 @@ export function Header() {
                 onClick={() => setOpen(false)}
                 className="mt-2 inline-flex items-center justify-center gap-1.5 rounded-xl bg-cta px-4 py-2.5 text-sm font-semibold text-navy-deep"
               >
-                Start Your Project
+                Contact
               </Link>
             </nav>
           </div>
@@ -115,9 +103,7 @@ export function Footer() {
           <div className="md:col-span-2">
             <Logo dark />
             <p className="mt-4 text-sm max-w-sm leading-relaxed">
-              Talentflow is an IT services and technology company headquartered in Hyderabad —
-              building software, cloud and data platforms, and training the next generation of
-              engineers through our structured internship programs.
+              Skillzenloop provides IT services, IT staffing, and healthcare staffing solutions to businesses across India.
             </p>
             <address className="mt-5 not-italic text-sm leading-relaxed text-white/60">
               {COMPANY_ADDRESS}
@@ -137,22 +123,13 @@ export function Footer() {
           </div>
           <div>
             <div className="text-white font-semibold text-sm">Connect</div>
-            <div className="mt-4 flex gap-3">
-              <SocialLink icon={Linkedin} />
-              <SocialLink icon={Twitter} />
-              <SocialLink icon={Instagram} />
-            </div>
-            <div className="mt-6 text-sm">Gachibowli, Hyderabad — India</div>
             <a href={`mailto:${SUPPORT_EMAIL}`} className="mt-2 block text-sm hover:text-emerald">
               {SUPPORT_EMAIL}
-            </a>
-            <a href={SUPPORT_WHATSAPP_URL} className="mt-1 block text-sm hover:text-emerald">
-              {SUPPORT_WHATSAPP}
             </a>
           </div>
         </div>
         <div className="mt-12 border-t border-white/10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-white/50">
-          <div>© {new Date().getFullYear()} Talentflow Hiring Solutions. All rights reserved.</div>
+          <div>© {new Date().getFullYear()} Skillzenloop. All rights reserved.</div>
           <div className="flex gap-5">
             <a href="#" className="hover:text-emerald">Privacy Policy</a>
             <a href="#" className="hover:text-emerald">Terms</a>
@@ -160,17 +137,6 @@ export function Footer() {
         </div>
       </div>
     </footer>
-  );
-}
-
-function SocialLink({ icon: Icon }: { icon: LucideIcon }) {
-  return (
-    <a
-      href="#"
-      className="flex h-9 w-9 items-center justify-center rounded-lg bg-white/5 hover:bg-emerald hover:text-navy-deep transition-colors"
-    >
-      <Icon className="h-4 w-4" />
-    </a>
   );
 }
 
@@ -255,4 +221,4 @@ export function PageHero({
 }
 
 export const APPLY_URL =
-  "https://docs.google.com/forms/d/e/1FAIpQLSek8RkeSJAgbtevx76cAeVw_U4hNkIsmO42wSIxIMhBdoQesQ/viewform?usp=header";
+  "https://docs.google.com/forms/d/e/1FAIpQLSf2eiawyO0lqwl_PlJpb7ocThe7KcFfAFHWrn-O6tqzaQge2w/viewform?usp=header";

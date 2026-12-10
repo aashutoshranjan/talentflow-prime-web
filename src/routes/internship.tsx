@@ -6,13 +6,13 @@ import { SiteShell, PageHero, SectionHeading } from "@/components/site/shared";
 export const Route = createFileRoute("/internship")({
   head: () => ({
     meta: [
-      { title: "Internship Program — Talentflow Technologies, Hyderabad" },
+      { title: "Internship Program — Skillzenloop Technologies, Hyderabad" },
       {
         name: "description",
         content:
-          "Apply for the Talentflow internship program in software development, cloud, data and AI. Mentor-led training, live projects and certification from our Hyderabad tech campus.",
+          "Apply for the Skillzenloop internship program in software development, cloud, data and AI. Mentor-led training, live projects and certification from our Hyderabad tech campus.",
       },
-      { property: "og:title", content: "Internship Program — Talentflow Technologies" },
+      { property: "og:title", content: "Internship Program — Skillzenloop Technologies" },
       {
         property: "og:description",
         content:
@@ -68,7 +68,7 @@ function Internship() {
             Build real software with <span className="text-gradient">engineers, not slideshows.</span>
           </>
         }
-        sub="A structured, mentor-led internship at Talentflow — live projects, code reviews, cloud deployments and a verifiable completion certificate."
+        sub="A structured, mentor-led internship at Skillzenloop — live projects, code reviews, cloud deployments and a verifiable completion certificate."
       />
 
       <section className="py-20 sm:py-28">

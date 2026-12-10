@@ -24,17 +24,17 @@ import {
 export const Route = createFileRoute("/payment")({
   head: () => ({
     meta: [
-      { title: "Complete Your Internship Enrollment — Talentflow" },
+      { title: "Complete Your Internship Enrollment — Skillzenloop" },
       {
         name: "description",
         content:
-          "Secure your seat in the Talentflow internship program. Pay the one-time enrollment fee via UPI, share your payment screenshot, and receive confirmation within 24 hours.",
+          "Secure your seat in the Skillzenloop internship program. Pay the one-time enrollment fee via UPI, share your payment screenshot, and receive confirmation within 24 hours.",
       },
-      { property: "og:title", content: "Complete Your Internship Enrollment — Talentflow" },
+      { property: "og:title", content: "Complete Your Internship Enrollment — Skillzenloop" },
       {
         property: "og:description",
         content:
-          "Pay your one-time internship enrollment fee via UPI and confirm your participation with Talentflow.",
+          "Pay your one-time internship enrollment fee via UPI and confirm your participation with Skillzenloop.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

@@ -13,16 +13,16 @@ import { SiteShell, SectionHeading } from "@/components/site/shared";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Talentflow — IT Services, Software & Cloud Company in Hyderabad" },
+      { title: "Skillzenloop — IT Services, Software & Cloud Company in Hyderabad" },
       {
         name: "description",
         content:
-          "Talentflow is an IT services company in Gachibowli, Hyderabad building software, cloud, data and AI solutions — plus mentor-led internship programs.",
+          "Skillzenloop is an IT services company building software, cloud, data and AI solutions for teams across the globe.",
       },
-      { property: "og:title", content: "Talentflow — IT Services, Software & Cloud Company in Hyderabad" },
+      { property: "og:title", content: "Skillzenloop — IT Services, Software & Cloud Company in Hyderabad" },
       {
         property: "og:description",
-        content: "Talentflow is an IT services company in Gachibowli, Hyderabad building software, cloud, data and AI solutions — plus mentor-led internship programs.",
+        content: "Skillzenloop is an IT services company building software, cloud, data and AI solutions for teams across the globe.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -74,7 +74,7 @@ function Home() {
               <br className="hidden sm:block" /> Engineered to Last.
             </h1>
             <p className="mt-6 text-lg sm:text-xl text-white/70 max-w-2xl mx-auto leading-relaxed">
-              Talentflow is a full-stack IT services company building web and mobile products, cloud
+              Skillzenloop is a full-stack IT services company building web and mobile products, cloud
               platforms, data pipelines and AI solutions for teams across the globe.
             </p>
             <div className="mt-9 flex flex-col sm:flex-row items-center justify-center gap-3">
@@ -123,7 +123,7 @@ function Home() {
                 </span>
                 <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-white">
                   Launch Your Tech Career with{" "}
-                  <span className="text-gradient">Talentflow.</span>
+                  <span className="text-gradient">Skillzenloop.</span>
                 </h2>
                 <p className="mt-5 text-white/70 text-lg leading-relaxed max-w-xl">
                   Join our mentor-led internship program in full stack development, cloud, data
@@ -175,7 +175,7 @@ function Home() {
               to="/why-us"
               className="inline-flex items-center gap-2 rounded-xl border border-border bg-card px-5 py-3 text-sm font-semibold text-navy-deep hover:border-emerald/50 transition"
             >
-              Why Talentflow
+              Why Skillzenloop
             </Link>
           </div>
         </div>

@@ -77,25 +77,23 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Talentflow — IT Services, Software & Cloud Company in Hyderabad" },
+      { title: "Skillzenloop — IT Services, Staffing & Technology Solutions" },
       {
         name: "description",
         content:
-          "Talentflow is an IT services company in Gachibowli, Hyderabad building software, cloud, data and AI solutions — plus mentor-led internship programs.",
+          "Skillzenloop provides IT services, IT staffing, and healthcare staffing solutions to businesses across India.",
       },
-      { name: "author", content: "Talentflow Hiring Solutions" },
-      { property: "og:title", content: "Talentflow — IT Services, Software & Cloud Company in Hyderabad" },
+      { name: "author", content: "Skillzenloop" },
+      { property: "og:title", content: "Skillzenloop — IT Services, Staffing & Technology Solutions" },
       {
         property: "og:description",
         content:
-          "Talentflow is an IT services company in Gachibowli, Hyderabad building software, cloud, data and AI solutions — plus mentor-led internship programs.",
+          "Skillzenloop provides IT services, IT staffing, and healthcare staffing solutions to businesses across India.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Talentflow — IT Services, Software & Cloud Company in Hyderabad" },
-      { name: "twitter:description", content: "Talentflow is an IT services company in Gachibowli, Hyderabad building software, cloud, data and AI solutions — plus mentor-led internship programs." },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/93bba9bc-bfd6-4cc7-91fe-f2ba1aba29f3/id-preview-fe401a23--9960ee95-26e8-459f-bf02-305dfb038323.lovable.app-1784680778189.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/93bba9bc-bfd6-4cc7-91fe-f2ba1aba29f3/id-preview-fe401a23--9960ee95-26e8-459f-bf02-305dfb038323.lovable.app-1784680778189.png" },
+      { name: "twitter:title", content: "Skillzenloop — IT Services, Staffing & Technology Solutions" },
+      { name: "twitter:description", content: "Skillzenloop provides IT services, IT staffing, and healthcare staffing solutions to businesses across India." },
     ],
     links: [
       { rel: "stylesheet", href: appCss },

@@ -5,13 +5,13 @@ import { SiteShell, PageHero, SectionHeading } from "@/components/site/shared";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About Us — Talentflow Hiring Solutions" },
+      { title: "About Us — Skillzenloop" },
       {
         name: "description",
         content:
-          "Talentflow is a Hyderabad-based recruitment firm built on speed, precision, and a genuine partnership with the businesses we hire for.",
+          "Skillzenloop is a Hyderabad-based recruitment firm built on speed, precision, and a genuine partnership with the businesses we hire for.",
       },
-      { property: "og:title", content: "About Talentflow Hiring Solutions" },
+      { property: "og:title", content: "About Skillzenloop" },
       {
         property: "og:description",
         content: "A premier recruitment partner built on speed, precision and partnership.",
@@ -47,7 +47,7 @@ function About() {
       <PageHero
         eyebrow={
           <>
-            <MapPin className="h-3.5 w-3.5 text-emerald" /> About Talentflow
+            <MapPin className="h-3.5 w-3.5 text-emerald" /> About Skillzenloop
           </>
         }
         title={
@@ -64,7 +64,7 @@ function About() {
             <SectionHeading
               eyebrow="Our Story"
               title="Built for the way modern teams actually hire."
-              sub="Talentflow Hiring Solutions was founded to solve a simple problem: quality recruitment shouldn't be slow, expensive, or a leap of faith."
+              sub="Skillzenloop was founded to solve a simple problem: quality recruitment shouldn't be slow, expensive, or a leap of faith."
             />
             <p className="mt-6 text-muted-foreground leading-relaxed">
               From our headquarters in Hyderabad, Telangana, we support startups, SMEs and enterprises
@@ -105,7 +105,7 @@ function About() {
                 Our promise
               </div>
               <p className="mt-3 text-lg leading-relaxed">
-                Your first hire is on us. Try Talentflow risk-free — pay only when you're convinced.
+                Your first hire is on us. Try Skillzenloop risk-free — pay only when you're convinced.
               </p>
             </div>
           </div>

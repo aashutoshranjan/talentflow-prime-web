@@ -1,18 +1,24 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState, type FormEvent } from "react";
 import { ArrowRight, CheckCircle2, Mail, MapPin, Phone } from "lucide-react";
-import { SiteShell, PageHero, SectionHeading } from "@/components/site/shared";
+import {
+  SiteShell,
+  PageHero,
+  SectionHeading,
+  COMPANY_ADDRESS,
+  SUPPORT_EMAIL,
+} from "@/components/site/shared";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact — Talentflow Hiring Solutions" },
+      { title: "Contact — Skillzenloop" },
       {
         name: "description",
         content:
-          "Ready to scale your team? Reach Talentflow Hiring Solutions in Hyderabad, Telangana. First hire on us — schedule your free trial search today.",
+          "Contact Skillzenloop for IT services, IT staffing, and healthcare staffing solutions across India.",
       },
-      { property: "og:title", content: "Contact Talentflow Hiring Solutions" },
+      { property: "og:title", content: "Contact Skillzenloop" },
       {
         property: "og:description",
         content: "Claim your free first hire — get in touch with our team.",
@@ -58,17 +64,17 @@ function Contact() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-12 gap-10">
             <div className="lg:col-span-5">
-              <SectionHeading eyebrow="Talentflow HQ" title="Gachibowli, Hyderabad — Serving Clients Globally." />
+              <SectionHeading eyebrow="Skillzenloop" title="Serving businesses across India." />
               <div className="mt-8 space-y-4">
-                <InfoRow icon={MapPin} label="Gachibowli, Hyderabad, Telangana · India" />
-                <InfoRow icon={Mail} label="hello@talentflow.in" />
+                <InfoRow icon={MapPin} label={COMPANY_ADDRESS} />
+                <InfoRow icon={Mail} label={SUPPORT_EMAIL} />
                 <InfoRow icon={Phone} label="+91 · Contact via form for direct line" />
               </div>
               <div className="mt-10 rounded-2xl bg-navy-deep p-6 text-white/80">
                 <div className="text-emerald font-semibold text-sm">First hire on us.</div>
                 <p className="mt-2 text-sm leading-relaxed">
                   Your first recruitment is complementary. Zero upfront cost, 60-day replacement —
-                  try Talentflow completely risk-free.
+                  try Skillzenloop completely risk-free.
                 </p>
               </div>
             </div>
@@ -87,7 +93,7 @@ function Contact() {
                       Thanks — we've got it.
                     </h3>
                     <p className="mt-2 text-sm text-muted-foreground">
-                      A Talentflow consultant will reach out within one business day.
+                      A Skillzenloop consultant will reach out within one business day.
                     </p>
                   </div>
                 ) : (
@@ -133,7 +139,7 @@ function Contact() {
                       Send Request <ArrowRight className="h-4 w-4" />
                     </button>
                     <p className="mt-3 text-xs text-muted-foreground">
-                      By submitting you agree to be contacted by Talentflow about your hiring needs.
+                      By submitting you agree to be contacted by Skillzenloop about your hiring needs.
                     </p>
                   </>
                 )}

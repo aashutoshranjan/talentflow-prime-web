@@ -13,13 +13,13 @@ import { SiteShell, PageHero, SectionHeading } from "@/components/site/shared";
 export const Route = createFileRoute("/domains")({
   head: () => ({
     meta: [
-      { title: "Technology Capabilities — Talentflow IT Services Hyderabad" },
+      { title: "Technology Capabilities — Skillzenloop IT Services Hyderabad" },
       {
         name: "description",
         content:
           "Engineering depth across software development, cloud, data & AI, and the industries we build for — healthcare, hospitality, manufacturing and finance.",
       },
-      { property: "og:title", content: "Technology Capabilities — Talentflow" },
+      { property: "og:title", content: "Technology Capabilities — Skillzenloop" },
       {
         property: "og:description",
         content: "Specialist engineering teams across six core capability areas.",
@@ -87,7 +87,7 @@ function Domains() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHeading
             eyebrow="Six Core Capabilities"
-            title="Where Talentflow delivers, consistently."
+            title="Where Skillzenloop delivers, consistently."
           />
           <div className="mt-14 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {domains.map((d) => (

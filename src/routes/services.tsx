@@ -14,13 +14,13 @@ import { SiteShell, PageHero, SectionHeading } from "@/components/site/shared";
 export const Route = createFileRoute("/services")({
   head: () => ({
     meta: [
-      { title: "IT Services — Software, Cloud & AI | Talentflow Hyderabad" },
+      { title: "IT Services — Software, Cloud & AI | Skillzenloop Hyderabad" },
       {
         name: "description",
         content:
           "Custom software development, cloud & DevOps, data and AI engineering from our Hyderabad team — delivered with a 60-day post-launch warranty.",
       },
-      { property: "og:title", content: "IT Services — Software, Cloud & AI | Talentflow Hyderabad" },
+      { property: "og:title", content: "IT Services — Software, Cloud & AI | Skillzenloop Hyderabad" },
       {
         property: "og:description",
         content:
@@ -71,7 +71,7 @@ function Services() {
             IT services, <span className="text-gradient">engineered for your roadmap.</span>
           </>
         }
-        sub="From a single product build to scaling an entire platform — Talentflow delivers software with speed, precision and a warranty."
+        sub="From a single product build to scaling an entire platform — Skillzenloop delivers software with speed, precision and a warranty."
       />
 
       <section className="py-20 sm:py-28">

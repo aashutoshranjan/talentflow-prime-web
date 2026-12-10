@@ -5,13 +5,13 @@ import { SiteShell, PageHero, SectionHeading } from "@/components/site/shared";
 export const Route = createFileRoute("/why-us")({
   head: () => ({
     meta: [
-      { title: "Why Talentflow — Recruitment Built for Outcomes" },
+      { title: "Why Skillzenloop — Recruitment Built for Outcomes" },
       {
         name: "description",
         content:
-          "60-day replacement guarantee, market-leading affordability, and pan-India reach — four commitments that make Talentflow the partner ambitious teams keep coming back to.",
+          "60-day replacement guarantee, market-leading affordability, and pan-India reach — four commitments that make Skillzenloop the partner ambitious teams keep coming back to.",
       },
-      { property: "og:title", content: "Why Choose Talentflow" },
+      { property: "og:title", content: "Why Choose Skillzenloop" },
       {
         property: "og:description",
         content: "60-day guarantee, affordable pricing, speed and pan-India reach.",
@@ -50,7 +50,7 @@ function WhyUs() {
   return (
     <SiteShell>
       <PageHero
-        eyebrow="Why Talentflow"
+        eyebrow="Why Skillzenloop"
         title={
           <>
             Four reasons teams <span className="text-gradient">keep coming back.</span>
@@ -84,7 +84,7 @@ function WhyUs() {
       <section className="py-16 bg-secondary/40">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <SectionHeading
-            eyebrow="The Talentflow Difference"
+            eyebrow="The Skillzenloop Difference"
             title="Every hire, backed by a written guarantee."
           />
           <ul className="mt-8 grid sm:grid-cols-2 gap-3">
